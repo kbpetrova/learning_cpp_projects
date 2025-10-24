@@ -1,0 +1,8 @@
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4\x64\Debug\DLLбиблиотека4.vcxproj.AssemblyReference.cache
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4\x64\Debug\DLLбиблиотека4.vcxproj.ResolveComReference.cache
+C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\System.IO.Pipelines.dll
+C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\System.Memory.dll
+C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\System.Buffers.dll
+C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4\x64\Debug\DLL_____.44817102.Up2Date

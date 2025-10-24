@@ -1,0 +1,29 @@
+﻿  DLLбиблиотека4.cpp
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(21,13): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+  
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(79,24): warning C4244: +=: преобразование "double" в "int", возможна потеря данных
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+  
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(80,28): warning C4244: *=: преобразование "double" в "int", возможна потеря данных
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+  
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(110,17): warning C4309: инициализация: усечение константного значения
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+      C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(110,17):
+      Сообщение диагностики возникло при импорте типа "Microsoft::Office::Interop::Word::Selection" из сборки "Interop.Microsoft.Office.Interop.Word.8.7, Version=8.7.0.0, Culture=neutral, PublicKeyToken=null".
+  
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(114,41): warning C4309: инициализация: усечение константного значения
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+      C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(114,41):
+      Сообщение диагностики возникло при импорте типа "Microsoft::Office::Interop::Word::_Document" из сборки "Interop.Microsoft.Office.Interop.Word.8.7, Version=8.7.0.0, Culture=neutral, PublicKeyToken=null".
+      C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(114,41):
+      Сообщение диагностики возникло при импорте типа "Microsoft::Office::Interop::Word::Document" из сборки "Interop.Microsoft.Office.Interop.Word.8.7, Version=8.7.0.0, Culture=neutral, PublicKeyToken=null".
+  
+C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(116,25): warning C4309: инициализация: усечение константного значения
+  (компиляция исходного файла "/DLLбиблиотека4.cpp")
+      C:\Users\petro\source\repos\DLLбиблиотека4\DLLбиблиотека4.cpp(116,25):
+      Сообщение диагностики возникло при импорте типа "Microsoft::Office::Interop::Word::Range" из сборки "Interop.Microsoft.Office.Interop.Word.8.7, Version=8.7.0.0, Culture=neutral, PublicKeyToken=null".
+  
+  AssemblyInfo.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  DLLбиблиотека4.vcxproj -> C:\Users\petro\source\repos\DLLбиблиотека4\x64\Debug\DLLбиблиотека4.dll

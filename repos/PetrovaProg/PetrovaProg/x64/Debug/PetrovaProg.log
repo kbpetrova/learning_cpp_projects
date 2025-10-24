@@ -1,0 +1,31 @@
+﻿  ТитульныйЛист.cpp
+C:\Users\petro\source\repos\PetrovaProg\БазовыеАлгоритмы2.h(177,32): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная6.h(347,35): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная5.h(329,35): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная4.h(430,34): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная3.h(247,34): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная2.h(487,34): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\Лабораторная1.h(460,34): warning C4101: e: неиспользованная локальная переменная
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\ТестоваяПрограмма.h(1136,74): warning C4965: неявная упаковка целого числа 0; используйте nullptr или явное приведение типов
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\ТестоваяПрограмма.h(1137,78): warning C4965: неявная упаковка целого числа 0; используйте nullptr или явное приведение типов
+  (компиляция исходного файла "ТитульныйЛист.cpp")
+  
+C:\Users\petro\source\repos\PetrovaProg\ТестоваяПрограмма.h(1590,1): warning C4715: PetrovaProg::ТестоваяПрограмма::CheckCheckBoxAnswer: значение возвращается не при всех путях выполнения
+  БазовыеАлгоритмы.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  PetrovaProg.vcxproj -> C:\Users\petro\source\repos\PetrovaProg\x64\Debug\PetrovaProg.exe

@@ -1,0 +1,65 @@
+C:\Users\Vika13\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.AssemblyReference.cache
+C:\Users\Vika13\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная3.resources
+C:\Users\Vika13\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ТитульныйЛист.resources
+C:\Users\Vika13\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.GenerateResource.cache
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.AssemblyReference.cache
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная1.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная2.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная3.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ТитульныйЛист.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.GenerateResource.cache
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.AssemblyReference.cache
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная1.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная2.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная3.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ТитульныйЛист.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.GenerateResource.cache
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\DLLбиблиотека.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\DLLбиблиотека.pdb
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaP.99E17AC6.Up2Date
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека.pdb
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaP.99E17AC6.Up2Date
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная4.resources
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека2.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека2.pdb
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная5.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная6.resources
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека3.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека3.pdb
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Массивы.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.БазовыеАлгоритмы.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.ResolveComReference.cache
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\Interop.Microsoft.Office.Interop.Word.8.7.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\stdole.dll
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.БазовыеАлгоритмы2.resources
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека4.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\DLLбиблиотека4.pdb
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ДвумерныеМассивы.resources
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\Interop.Microsoft.Office.Interop.Excel.1.9.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\System.IO.Pipelines.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\System.Memory.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\System.Buffers.dll
+C:\Users\petro\source\repos\PetrovaProg\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\Interop.Microsoft.Office.Interop.Word.8.7.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\System.IO.Pipelines.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\Interop.Microsoft.Office.Interop.Excel.1.9.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\System.Memory.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\System.Buffers.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\stdole.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\DLLбиблиотека2.pdb
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\DLLбиблиотека3.pdb
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\x64\Debug\DLLбиблиотека4.pdb
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.vcxproj.ResolveComReference.cache
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.БазовыеАлгоритмы.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.БазовыеАлгоритмы2.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ДвумерныеМассивы.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная4.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная5.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Лабораторная6.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.Массивы.resources
+C:\Users\petro\OneDrive\Рабочий стол\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ТестоваяПрограмма.resources
+C:\Users\petro\source\repos\PetrovaProg\PetrovaProg\x64\Debug\PetrovaProg.ТестоваяПрограмма.resources
